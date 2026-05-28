@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>Pricing - BizAutomatrix</title>
-  <meta name="description" content="Free audit, 7-day starter implementation, and monthly support pricing for website, SEO, review, inquiry, and automation systems."/>
+  <title>Packages - BizAutomatrix</title>
+  <meta name="description" content="Start with a free audit, then get a custom quote for website, SEO, review, inquiry, and automation implementation."/>
   <link rel="canonical" href="https://bizautomatrix.com/pricing.html"/>
   <meta property="og:type"        content="website"/>
   <meta property="og:url"         content="https://bizautomatrix.com/pricing.html"/>
-  <meta property="og:title"       content="Pricing - BizAutomatrix"/>
-  <meta property="og:description" content="Start with a free audit, then choose a 7-day website, SEO, review, inquiry, and automation starter package."/>
+  <meta property="og:title"       content="Packages - BizAutomatrix"/>
+  <meta property="og:description" content="Free audit first. Paid work is scoped after we review your website, SEO, reviews, inquiry flow, and automation needs."/>
   <meta property="og:image"       content="https://bizautomatrix.com/og-image.png"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&display=swap" rel="stylesheet"/>
@@ -70,7 +70,7 @@
     .plan-name{font-family:'Syne',system-ui,sans-serif;font-size:22px;font-weight:900;color:#111;margin-bottom:4px;}
     .plan-tagline{font-size:13px;color:#6b7280;margin-bottom:20px;}
     .plan-price{display:flex;align-items:flex-end;gap:4px;margin-bottom:6px;}
-    .price-amount{font-family:'Syne',system-ui,sans-serif;font-size:48px;font-weight:900;color:#111;line-height:1;}
+    .price-amount{font-family:'Syne',system-ui,sans-serif;font-size:clamp(30px,4vw,40px);font-weight:900;color:#111;line-height:1.05;}
     .price-period{font-size:14px;color:#9ca3af;font-weight:600;margin-bottom:8px;}
     .price-annual{font-size:12px;color:#00B894;font-weight:700;margin-bottom:20px;min-height:18px;}
     .plan-cta{display:block;text-align:center;padding:14px;border-radius:14px;font-weight:800;font-size:15px;text-decoration:none;transition:filter .15s,transform .1s;margin-bottom:24px;}
@@ -149,6 +149,7 @@
     .contact-badge{display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(0,0,0,.65);text-decoration:none;}
     .contact-badge:hover{color:#FF9F43;}
     .plan-bottom-note{font-size:11px;color:#9ca3af;text-align:center;margin-top:8px;line-height:1.6;}
+    .toggle-wrap,.compare-wrap{display:none;}
 </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-76JEEVT8TB"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-76JEEVT8TB');</script>
@@ -162,7 +163,6 @@
   <div class="topbar">
     <a class="brand" href="./index.html">
       <div class="nav-pixel"><div class="rubik-cube"><div class="rc-grid"><div class="rc rc1"></div><div class="rc rc2"></div><div class="rc rc3"></div><div class="rc rc4"></div><div class="rc rc5"></div><div class="rc rc6"></div><div class="rc rc7"></div><div class="rc rc8"></div><div class="rc rc9"></div></div></div></div>
-      </div>
       <div>
         <div class="brand-title">BizAutomatrix</div>
         <div class="brand-sub">Digital Transformations</div>
@@ -171,7 +171,7 @@
     <nav class="nav">
       <a href="./index.html#how">How It Works</a>
       <a href="./index.html#services">Services</a>
-      <a href="./pricing.html" class="active">Pricing</a>
+      <a href="./pricing.html" class="active">Packages</a>
       <a href="./results.html" style="display:inline-flex;align-items:center;gap:5px;">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
         Results
@@ -190,7 +190,7 @@
   <button class="mm-close" id="mobileClose">✕</button>
     <a class="mm-link" href="./index.html#how">How It Works</a>
     <a class="mm-link" href="./index.html#services">Services</a>
-    <a class="mm-link" href="./pricing.html">Pricing</a>
+    <a class="mm-link" href="./pricing.html">Packages</a>
     <a class="mm-link" href="./results.html">📊 Results</a>
     <a class="mm-link" href="./blog.html">Blog</a>
     <a class="mm-link" href="./index.html#faq">FAQ</a>
@@ -202,10 +202,10 @@
   <div class="hero">
     <div class="hero-eyebrow">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-      Free Audit -> 7-Day Starter
+      Free Audit -> Custom Quote
     </div>
-    <h1>Start with the <span>first upgrade worth paying for</span></h1>
-    <p>Website, SEO, review, inquiry, and automation packages for industrial, local, engineering, and product businesses.</p>
+    <h1>Plans are scoped <span>after your free audit</span></h1>
+    <p>We do not publish fixed public pricing. First we review your website, SEO, review flow, inquiry path, and automation needs, then recommend the right scope.</p>
     <div class="toggle-wrap">
       <span class="toggle-label active" id="labelMonthly">Monthly</span>
       <div class="toggle" id="billingToggle" onclick="toggleBilling()"><div class="toggle-knob"></div></div>
@@ -221,8 +221,8 @@
       <div class="plan-icon">🌱</div>
       <div class="plan-name">Free Audit</div>
       <div class="plan-tagline">Find the best first upgrade</div>
-      <div class="plan-price"><span class="price-amount">$0</span></div>
-      <div class="price-period">no payment needed</div>
+      <div class="plan-price"><span class="price-amount">No Cost</span></div>
+      <div class="price-period">first step</div>
       
       
       <div class="price-annual" id="s-annual">&nbsp;</div>
@@ -246,12 +246,12 @@
       <div class="plan-icon">🚀</div>
       <div class="plan-name">7-Day Starter</div>
       <div class="plan-tagline">First paid implementation sprint</div>
-      <div class="plan-price"><span class="price-amount">$500+</span></div>
-      <div class="price-period">or BDT 25k+ setup</div>
+      <div class="plan-price"><span class="price-amount">Custom Quote</span></div>
+      <div class="price-period">after audit</div>
       
       
       <div class="price-annual" id="g-annual">&nbsp;</div>
-      <a class="plan-cta cta-accent" href="./index.html#demo">Request Audit</a>
+      <a class="plan-cta cta-accent" href="./index.html#demo">Book Demo Call</a>
       <hr class="divider"/>
       <ul class="feature-list">
         <li><span class="check check-yes">✓</span><div><div class="feat-label">Website and conversion fixes</div></div></li>
@@ -270,12 +270,12 @@
       <div class="plan-icon">👑</div>
       <div class="plan-name">Monthly Support</div>
       <div class="plan-tagline">Keep SEO, reviews, reports moving</div>
-      <div class="plan-price"><span class="price-amount">$150+</span></div>
-      <div class="price-period">per month after setup</div>
+      <div class="plan-price"><span class="price-amount">Call Us</span></div>
+      <div class="price-period">after setup</div>
       
       
       <div class="price-annual" id="p-annual">&nbsp;</div>
-      <a class="plan-cta cta-dark" href="./index.html#demo">Plan Support</a>
+      <a class="plan-cta cta-dark" href="tel:+14042037674">Call for Pricing</a>
       <hr class="divider"/>
       <ul class="feature-list">
         <li><span class="check check-yes">✓</span><div><div class="feat-label">Monthly SEO report</div></div></li>
@@ -299,9 +299,9 @@
         <thead>
           <tr>
             <th>Feature</th>
-            <th>🌱 Starter<br><span style="font-weight:500;color:#9ca3af;font-size:12px;">Custom Pricing</span></th>
-            <th class="th-popular">🚀 Growth<br><span style="font-weight:600;color:#d97706;font-size:12px;">Custom Pricing</span></th>
-            <th>👑 Pro<br><span style="font-weight:500;color:#9ca3af;font-size:12px;">Custom Pricing</span></th>
+            <th>🌱 Starter<br><span style="font-weight:500;color:#9ca3af;font-size:12px;">Custom Quote</span></th>
+            <th class="th-popular">🚀 Growth<br><span style="font-weight:600;color:#d97706;font-size:12px;">Custom Quote</span></th>
+            <th>👑 Pro<br><span style="font-weight:500;color:#9ca3af;font-size:12px;">Custom Quote</span></th>
           </tr>
         </thead>
         <tbody>
@@ -325,35 +325,35 @@
   <div class="faq-wrap">
     <h2>Frequently Asked Questions</h2>
     <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)">Do you offer a free trial? <span class="faq-icon">+</span></div>
-      <div class="faq-a">We offer a free audit of your current Google presence — no payment needed. This shows you exactly where you stand before you commit to anything.</div>
+      <div class="faq-q" onclick="toggleFaq(this)">Why do you not show fixed public prices? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Because every business needs a different first step. A small website SEO cleanup, a review workflow, and a full automation build should not be priced the same. We audit first, then quote clearly.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)">Can I cancel anytime? <span class="faq-icon">+</span></div>
-      <div class="faq-a">Yes. No long-term contracts — cancel anytime with 7 days notice. We earn your business every month through results, not lock-ins.</div>
+      <div class="faq-q" onclick="toggleFaq(this)">Can I get a price before paying? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Yes. The first audit is free. After that, we share the recommended scope, timeline, and price before any paid implementation starts.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)">How do I pay? <span class="faq-icon">+</span></div>
-      <div class="faq-a">Our sales team will walk you through payment options after understanding your needs. Reach out at <a href="mailto:info@bizautomatrix.com" style="color:#FF9F43;">info@bizautomatrix.com</a> or WhatsApp <a href="https://wa.me/14042037674" style="color:#FF9F43;">+1 (404) 203-7674</a> and we\'ll respond within 24 hours.</div>
+      <div class="faq-q" onclick="toggleFaq(this)">How do I request a quote? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Use the free audit form, email <a href="mailto:info@bizautomatrix.com" style="color:#FF9F43;">info@bizautomatrix.com</a>, or WhatsApp <a href="https://wa.me/14042037674" style="color:#FF9F43;">+1 (404) 203-7674</a>. We will review your needs and send the next-step quote.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="toggleFaq(this)">When will I see results? <span class="faq-icon">+</span></div>
       <div class="faq-a">Most clients see measurable improvements in profile views and call volume within 30–60 days. Google Maps ranking improvements typically take 60–90 days depending on competition in your area.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)">Do you work with businesses in USA? <span class="faq-icon">+</span></div>
-      <div class="faq-a">Absolutely. We serve both USA and USA businesses. Our team is based in Atlanta, GA and USA — so we understand both markets deeply.</div>
+      <div class="faq-q" onclick="toggleFaq(this)">Do you work with businesses in the USA and Bangladesh? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Absolutely. We serve both USA and Bangladesh businesses, with a strong focus on local, engineering, manufacturing, and product-based companies.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)">Can I upgrade or downgrade my plan? <span class="faq-icon">+</span></div>
-      <div class="faq-a">Yes! WhatsApp us at +1 (404) 203-7674 and we'll switch your plan at the start of your next billing cycle with no penalties.</div>
+      <div class="faq-q" onclick="toggleFaq(this)">Can I see more package details after login? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Yes. Client-specific tasks, reports, and next actions can be reviewed inside the BizAutomatrix portal after the audit or onboarding step.</div>
     </div>
   </div>
 
   <!-- TEAM REACH OUT -->
   <div style="text-align:center;margin:50px 0 0;padding:40px 24px;background:linear-gradient(135deg,rgba(255,159,67,.08),rgba(162,155,254,.06));border:1px solid rgba(255,159,67,.15);border-radius:24px;">
     <h3 style="font-family:'Syne',sans-serif;font-size:24px;font-weight:900;color:#fff;margin-bottom:8px;">Not sure which plan fits your business?</h3>
-    <p style="font-size:14px;color:rgba(255,255,255,.5);margin-bottom:24px;">Tell us about your goals — our team will reply with a tailored plan and transparent pricing.</p>
+    <p style="font-size:14px;color:rgba(255,255,255,.5);margin-bottom:24px;">Tell us about your goals — our team will reply with a tailored plan and transparent quote.</p>
     <div style="display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;">
       <a href="mailto:info@bizautomatrix.com" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-size:13px;font-weight:600;color:#fff;text-decoration:none;">✉️ info@bizautomatrix.com</a>
       <a href="https://wa.me/14042037674" target="_blank" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;background:rgba(37,211,102,.12);border:1px solid rgba(37,211,102,.25);font-size:13px;font-weight:600;color:#fff;text-decoration:none;">💬 WhatsApp +1 (404) 203-7674</a>
@@ -364,7 +364,7 @@
   <!-- CTA BANNER -->
   <div class="cta-banner">
     <h2>Not sure which plan? Start with a free audit.</h2>
-    <p>We'll analyze your Google presence and recommend the right plan — no pressure, no commitment.</p>
+    <p>We'll analyze your website, SEO, review flow, and inquiry path, then recommend the right next step with no pressure.</p>
     <div class="btns">
       <a class="btn-primary" href="./index.html#contact">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg>

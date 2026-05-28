@@ -215,7 +215,7 @@ body::before{content:'';position:fixed;inset:0;background-image:url("data:image/
 @media(max-width:900px){.eng-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:600px){.eng-grid{grid-template-columns:1fr;}}
 
-/* PRICING */
+/* PACKAGES */
 .pricing-tabs{display:flex;gap:8px;margin-bottom:48px;flex-wrap:wrap;}
 .ptab{padding:10px 24px;border-radius:12px;border:1.5px solid var(--border);background:transparent;color:var(--muted);font-size:14px;font-weight:600;cursor:pointer;transition:all .2s;}
 .ptab.active{background:rgba(255,159,67,.1);border-color:rgba(255,159,67,.35);color:var(--orange);}
@@ -354,7 +354,7 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
     <a href="#digital-marketing">Digital Marketing</a>
     <a href="#software-ai">Software & AI</a>
     <a href="#engineering">Engineering</a>
-    <a href="#pricing">Pricing</a>
+    <a href="#pricing">Packages</a>
     <a href="./blog.html">Blog</a>
   </div>
   <div class="nav-actions">
@@ -372,7 +372,7 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
   <a href="#digital-marketing" class="mm-link" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Digital Marketing</a>
   <a href="#software-ai" class="mm-link" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Software & AI</a>
   <a href="#engineering" class="mm-link" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Engineering</a>
-  <a href="#pricing" class="mm-link" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Pricing</a>
+  <a href="#pricing" class="mm-link" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Packages</a>
   <a href="./blog.html" class="mm-link" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Blog</a>
   <a href="https://app.bizautomatrix.com/login" class="mm-link" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Login</a>
   <a href="#demo" class="mm-cta" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Request Free Audit</a>
@@ -390,7 +390,7 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
       <p class="hero-sub">We help engineering, manufacturing, railway supplier, industrial automation, and local service businesses get more qualified inquiries with SEO, review collection, product/service pages, quote workflows, dashboards, and AI-assisted follow-up.</p>
       <div class="hero-actions">
         <a href="#demo" class="btn-primary">Request Free Audit -></a>
-        <a href="#pricing" class="btn-outline">See Starter Pricing</a>
+        <a href="#pricing" class="btn-outline">See Starter Options</a>
       </div>
       <div class="hero-trust">
         <div class="trust-item"><div class="trust-dot"></div> Website + SEO + review automation</div>
@@ -773,7 +773,7 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
       <div class="proc-card fade-up d1">
         <div class="proc-num">02</div>
         <div class="proc-title">Strategy & Proposal</div>
-        <p class="proc-desc">We deliver a detailed plan with scope, timeline, pricing, and expected outcomes — no vague estimates.</p>
+        <p class="proc-desc">We deliver a detailed plan with scope, timeline, quote, and expected outcomes — no vague estimates.</p>
       </div>
       <div class="proc-card fade-up d2">
         <div class="proc-num">03</div>
@@ -789,12 +789,12 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
   </div>
 </section>
 
-<!-- PRICING -->
+<!-- PACKAGES -->
 <section class="section" id="pricing" style="background:var(--bg2);">
   <div class="section-inner">
-    <div class="section-eyebrow fade-up">Pricing</div>
-    <div class="section-title fade-up">Start small.<br>Upgrade only after the audit.</div>
-    <p class="section-sub fade-up">The first conversation is free. Paid work starts with a clear 7-day starter scope, then monthly support only if the business needs it.</p>
+    <div class="section-eyebrow fade-up">Packages</div>
+    <div class="section-title fade-up">Free audit first.<br>Custom quote after review.</div>
+    <p class="section-sub fade-up">We do not show fixed public pricing because every client starts in a different place. The audit tells us whether you need website fixes, SEO tasks, review automation, quote flow, app work, or monthly support.</p>
 
     <div class="pricing-tabs" style="margin-top:48px;">
       <button class="ptab active" onclick="switchPrice(this,'p-dm')">📊 Digital Marketing</button>
@@ -802,13 +802,13 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
       <button class="ptab" onclick="switchPrice(this,'p-eng')">🏭 Engineering</button>
     </div>
 
-    <!-- Digital Marketing Pricing -->
+    <!-- Digital Marketing Packages -->
     <div id="p-dm" class="price-panel active">
       <div class="price-grid">
         <div class="price-card fade-up">
           <div class="price-name">Free Audit</div>
-          <div class="price-amount">$0</div>
-          <div class="price-period">no payment needed</div>
+          <div class="price-amount">No Cost</div>
+          <div class="price-period">first step</div>
           <p class="price-desc">A practical audit before you commit to any paid work.</p>
           <ul class="price-features">
             <li>Website and SEO review</li>
@@ -823,8 +823,8 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
         </div>
         <div class="price-card fade-up d1">
           <div class="price-name">Bangladesh Starter</div>
-          <div class="price-amount">BDT 25k+</div>
-          <div class="price-period">7-day setup</div>
+          <div class="price-amount">Custom Quote</div>
+          <div class="price-period">after audit</div>
           <p class="price-desc">For Bangladesh engineering, manufacturing, railway supplier, and local service businesses.</p>
           <ul class="price-features">
             <li>Homepage/service page upgrade plan</li>
@@ -835,13 +835,13 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
             <li>Email/WhatsApp support</li>
             <li class="no">Large custom app build</li>
           </ul>
-          <a href="#demo" class="price-btn price-btn-outline">Discuss Starter</a>
+          <a href="#demo" class="price-btn price-btn-outline">Book Demo Call</a>
         </div>
         <div class="price-card highlight fade-up d2">
           <div class="price-badge">Most Popular</div>
           <div class="price-name">USA Starter</div>
-          <div class="price-amount">$500+</div>
-          <div class="price-period">7-day setup</div>
+          <div class="price-amount">Custom Quote</div>
+          <div class="price-period">after audit</div>
           <p class="price-desc">For US local, industrial, automation, and supplier businesses that need better inquiries fast.</p>
           <ul class="price-features">
             <li>Website and conversion fixes</li>
@@ -856,8 +856,8 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
         </div>
         <div class="price-card fade-up d3">
           <div class="price-name">Monthly Support</div>
-          <div class="price-amount">$150+</div>
-          <div class="price-period">per month</div>
+          <div class="price-amount">Call Us</div>
+          <div class="price-period">after setup</div>
           <p class="price-desc">For clients who want ongoing SEO, reviews, reports, content, and automation support.</p>
           <ul class="price-features">
             <li>Monthly SEO report</li>
@@ -867,18 +867,18 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
             <li>Competitor checks</li>
             <li>Dashboard review call</li>
           </ul>
-          <a href="#demo" class="price-btn price-btn-outline">Plan Monthly Work</a>
+          <a href="tel:+14042037674" class="price-btn price-btn-outline">Call Us for Pricing</a>
         </div>
       </div>
     </div>
 
-    <!-- Software & AI Pricing -->
+    <!-- Software & AI Packages -->
     <div id="p-ai" class="price-panel">
       <div class="price-grid">
         <div class="price-card fade-up">
           <div class="price-name">Starter</div>
-          <div class="price-amount">$1,500</div>
-          <div class="price-period">one-time project</div>
+          <div class="price-amount">Scoped</div>
+          <div class="price-period">proposal first</div>
           <p class="price-desc">For small automations, landing pages, or simple integrations with quick turnaround.</p>
           <ul class="price-features">
             <li>Up to 2 weeks delivery</li>
@@ -893,8 +893,8 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
         </div>
         <div class="price-card fade-up d1">
           <div class="price-name">Growth</div>
-          <div class="price-amount">$4,500</div>
-          <div class="price-period">one-time project</div>
+          <div class="price-amount">Scoped</div>
+          <div class="price-period">proposal first</div>
           <p class="price-desc">Full-featured web application or automation system with AI components.</p>
           <ul class="price-features">
             <li>4–6 weeks delivery</li>
@@ -910,8 +910,8 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
         <div class="price-card highlight fade-up d2">
           <div class="price-badge">Most Popular</div>
           <div class="price-name">Scale</div>
-          <div class="price-amount">$9,500</div>
-          <div class="price-period">one-time project</div>
+          <div class="price-amount">Scoped</div>
+          <div class="price-period">proposal first</div>
           <p class="price-desc">Complex SaaS platform, multi-service AI system, or enterprise automation suite.</p>
           <ul class="price-features">
             <li>8–12 weeks delivery</li>
@@ -926,8 +926,8 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
         </div>
         <div class="price-card fade-up d3">
           <div class="price-name">Retainer</div>
-          <div class="price-amount">$2,500</div>
-          <div class="price-period">per month</div>
+          <div class="price-amount">Call Us</div>
+          <div class="price-period">support scope</div>
           <p class="price-desc">Ongoing development and AI support for teams that need a reliable technical partner.</p>
           <ul class="price-features">
             <li>40 hours / month</li>
@@ -941,17 +941,17 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
           <a href="#demo" class="price-btn price-btn-outline">Book a Call</a>
         </div>
       </div>
-      <p style="text-align:center;font-size:13px;color:var(--muted);margin-top:24px;">All projects include a detailed proposal with fixed scope and price. No hourly billing surprises.</p>
+      <p style="text-align:center;font-size:13px;color:var(--muted);margin-top:24px;">All paid work starts with a clear proposal after discovery. No hourly billing surprises.</p>
     </div>
 
-    <!-- Engineering Pricing -->
+    <!-- Engineering Packages -->
     <div id="p-eng" class="price-panel">
       <div style="max-width:700px;margin:0 auto;">
         <div class="price-custom">
           <div style="font-size:48px;margin-bottom:16px;">🏭</div>
           <h3>Industrial projects start with the website and inquiry system.</h3>
           <p>For most engineering, manufacturing, and railway supplier businesses, the fastest first win is not a large factory project. It is a better website, clearer product/service pages, quote capture, review flow, and a dashboard that tracks follow-up.</p>
-          <p style="color:var(--muted);font-size:14px;margin-top:16px;margin-bottom:32px;">Starter range: <strong style="color:#fff;">BDT 25,000-60,000 or USD 500-1,500</strong>. Larger engineering, AI, and operations projects are scoped after the first audit.</p>
+          <p style="color:var(--muted);font-size:14px;margin-top:16px;margin-bottom:32px;">A quote is shared after we understand the business, website, product/service flow, and automation scope. Larger engineering, AI, and operations projects are scoped after the first audit.</p>
           <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
             <a href="#demo" class="btn-primary">Request Free Audit -></a>
             <a href="mailto:info@bizautomatrix.com" class="btn-outline">Email Us Your Brief</a>
@@ -1100,7 +1100,7 @@ footer{background:#040608;border-top:1px solid var(--border);padding:60px 40px 3
       </div>
       <div class="footer-col">
         <h4>Company</h4>
-        <a href="#pricing">Pricing</a>
+        <a href="#pricing">Packages</a>
         <a href="./blog.html">Blog</a>
         <a href="#demo">Book a Demo</a>
         <a href="https://app.bizautomatrix.com/login">Platform Login</a>
@@ -1160,7 +1160,7 @@ function switchSnap(btn, panelId) {
   document.getElementById(panelId).classList.add('active');
 }
 
-// Pricing tabs
+// Package tabs
 function switchPrice(btn, panelId) {
   document.querySelectorAll('.ptab').forEach(t => t.classList.remove('active'));
   document.querySelectorAll('.price-panel').forEach(p => p.classList.remove('active'));
