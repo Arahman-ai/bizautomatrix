@@ -36,7 +36,12 @@
     .nav-links a:hover{color:#fff;}
     .nav-cta{padding:8px 18px;border-radius:999px;background:linear-gradient(135deg,var(--orange),var(--coral));color:#fff;font-size:13px;font-weight:700;text-decoration:none;transition:filter .15s;}
     .nav-cta:hover{filter:brightness(1.1);}
-    @media(max-width:640px){.nav-links{display:none;}}
+    @media(max-width:640px){
+      nav{padding:12px 16px;gap:12px;align-items:flex-start;}
+      .nav-links{display:flex;gap:10px;overflow-x:auto;padding-bottom:2px;}
+      .nav-links a{white-space:nowrap;}
+      .brand-name{font-size:14px;}
+    }
 
     /* HERO */
     .hero{text-align:center;padding:100px 24px 60px;position:relative;overflow:hidden;}
@@ -147,6 +152,7 @@
     <a href="./index.html">Home</a>
     <a href="./pricing.html">Pricing</a>
     <a href="./results.html" style="color:#fff;">Results</a>
+    <a href="./blog.html">Blog</a>
     <a class="nav-cta" href="./index.html#contact">Get Free Audit</a>
     <a href="https://app.bizautomatrix.com/login" class="nav-login" style="display:flex;align-items:center;gap:6px;padding:7px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.75);font-size:13px;font-weight:600;text-decoration:none;transition:border-color .15s,color .15s;">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
