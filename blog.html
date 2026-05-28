@@ -34,6 +34,10 @@ body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
 .eyebrow{display:inline-flex;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,159,67,.28);background:rgba(255,159,67,.1);color:var(--orange);font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;margin-bottom:22px}
 h1{font-size:clamp(38px,7vw,72px);line-height:1;font-weight:900;letter-spacing:-2px;max-width:900px;margin:0 auto 20px}
 .hero p{max-width:650px;margin:0 auto;color:var(--muted);font-size:18px;line-height:1.7}
+.page-options{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px auto 0;max-width:760px}
+.page-options a{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--border2);border-radius:999px;padding:10px 15px;color:#fff;text-decoration:none;font-size:13px;font-weight:800;background:rgba(255,255,255,.05)}
+.page-options a.primary{border-color:transparent;background:linear-gradient(135deg,var(--orange),var(--coral))}
+.page-options a:hover{background:rgba(255,255,255,.1)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px 80px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
 .card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:26px;text-decoration:none;display:flex;flex-direction:column;min-height:245px;transition:transform .18s,border-color .18s}
@@ -52,7 +56,7 @@ h1{font-size:clamp(38px,7vw,72px);line-height:1;font-weight:900;letter-spacing:-
 .btn.secondary{border:1px solid var(--border2);color:#fff}
 footer{border-top:1px solid var(--border);padding:28px 24px;color:rgba(255,255,255,.45);text-align:center;font-size:13px}
 @media(max-width:860px){.links,.nav-actions{display:none}.hamburger{display:block}.navbar{padding:0 20px}.grid{grid-template-columns:1fr}.hero{padding-top:66px}.cta{padding:26px 20px}}
-@media(max-width:600px){h1{font-size:32px;letter-spacing:-1px;overflow-wrap:break-word}.hero p{font-size:16px}.wrap{padding-left:18px;padding-right:18px}.card{padding:24px 22px}}
+@media(max-width:600px){h1{font-size:32px;letter-spacing:-1px;overflow-wrap:break-word}.hero p{font-size:16px}.page-options a{width:100%}.wrap{padding-left:18px;padding-right:18px}.card{padding:24px 22px}}
 </style>
 </head>
 <body>
@@ -86,6 +90,13 @@ footer{border-top:1px solid var(--border);padding:28px 24px;color:rgba(255,255,2
   <div class="eyebrow">Blog & Resources</div>
   <h1>Practical growth notes for websites, SEO, reviews, and automation.</h1>
   <p>Use these guides to improve Google visibility, collect more reviews, strengthen website conversion, and decide which automation work is worth doing first.</p>
+  <div class="page-options" aria-label="Page navigation options">
+    <a href="./index.html">Home</a>
+    <a href="./pricing.html">Pricing</a>
+    <a href="./results.html">Results</a>
+    <a href="https://app.bizautomatrix.com/login">Login</a>
+    <a href="./index.html#demo" class="primary">Request Free Audit</a>
+  </div>
 </header>
 
 <main class="wrap">
